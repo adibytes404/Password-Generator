@@ -1,4 +1,4 @@
 # Password Generator
 
-A simple Python project to generate random passwords using letters, numbers, and symbols.
+A Python program that asks users how many letters, numbers, and symbols they want, then generates a randomized password accordingly.
 
